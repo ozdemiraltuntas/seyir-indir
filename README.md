@@ -1,14 +1,13 @@
-# Seyir
+# Seyir IPTV
 
 Android telefon, tablet ve TV Box için IPTV oynatıcı.
 
-### [⬇ Seyir 1.6.0 indir](https://github.com/ozdemiraltuntas/seyir-indir/raw/main/Seyir-v1.6.0.apk)
+### [⬇ Seyir IPTV 1.7.0 indir](https://github.com/ozdemiraltuntas/seyir-indir/raw/main/Seyir-IPTV-v1.7.0.apk)
 
 **Bu sürümde**
 
-- Yeni sürümler artık uygulamanın içinden geliyor
-- Küçük pencerede altta telefonun ana ekranı görünüyor
-- Listeni uzaktaki birine kodla gönderebiliyorsun
+- Uygulamanın yeni adı: Seyir IPTV
+- Eski Android'li TV kutularında güncelleme izni artık adım adım anlatılıyor
 
 **Kurulum**
 
@@ -18,6 +17,6 @@ Android telefon, tablet ve TV Box için IPTV oynatıcı.
 
 Sonraki güncellemeler uygulamanın içinden gelir. Elle bakmak için: **Ayarlar > Güncelleme > Güncellemeyi denetle**.
 
-Android 6 ve üstünde çalışır. Seyir yayın sağlamaz; yalnızca senin eklediğin listeleri oynatır.
+Android 6 ve üstünde çalışır. Seyir IPTV yayın sağlamaz; yalnızca senin eklediğin listeleri oynatır.
 
 Geliştirici: **Özdemir ALTUNTAŞ**
