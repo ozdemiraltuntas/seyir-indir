@@ -1,11 +1,12 @@
 {
-  "kod": 11,
-  "surum": "1.7.1",
-  "apk": "Seyir-IPTV-v1.7.1.apk",
-  "sha256": "f24180e7c2cd9d6776aba18d7e25483709bd2e814723e35722d6a12b102a6aa5",
-  "boyut": 4779711,
+  "kod": 12,
+  "surum": "1.8.0",
+  "apk": "Seyir-IPTV-v1.8.0.apk",
+  "sha256": "ac29ef54533016cb3a70ca365ee176ef0ecb9667d0bf583e86c191f318edb5fb",
+  "boyut": 4796095,
   "yenilikler": [
-    "Yetişkin kanalları son izlenenlerde görünmüyor",
-    "Uygulama hiçbir zaman yetişkin bir kanaldan açılmıyor"
+    "Cok sayida linki topluca kontrol etme (M3U Kontrol) artik Seyir IPTV icinde",
+    "Calisan linkleri tek dokunusla listelere ekliyor",
+    "Kontrol ekraninda Calisan/Supheli/Bozuk renkleri hep belli"
   ]
 }

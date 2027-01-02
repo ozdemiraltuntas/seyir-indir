@@ -2,12 +2,13 @@
 
 Android telefon, tablet ve TV Box için IPTV oynatıcı.
 
-### [⬇ Seyir IPTV 1.7.1 indir](https://github.com/ozdemiraltuntas/seyir-indir/raw/main/Seyir-IPTV-v1.7.1.apk)
+### [⬇ Seyir IPTV 1.8.0 indir](https://github.com/ozdemiraltuntas/seyir-indir/raw/main/Seyir-IPTV-v1.8.0.apk)
 
 **Bu sürümde**
 
-- Yetişkin kanalları son izlenenlerde görünmüyor
-- Uygulama hiçbir zaman yetişkin bir kanaldan açılmıyor
+- Cok sayida linki topluca kontrol etme (M3U Kontrol) artik Seyir IPTV icinde
+- Calisan linkleri tek dokunusla listelere ekliyor
+- Kontrol ekraninda Calisan/Supheli/Bozuk renkleri hep belli
 
 **Kurulum**
 
